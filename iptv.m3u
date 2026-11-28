@@ -40,8 +40,6 @@ http://192.168.8.80:1905/884121956
 http://192.168.8.80:1905/624878970
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://192.168.8.80:1905/logo-cache/f419523bbcb3e0d71eee.webp?v=1795844550781&from=source" group-title="央视",CGTN
 http://192.168.8.80:1905/609017205
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://192.168.8.80:1905/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" group-title="湖南",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://192.168.8.80:1905/logo-cache/60c1c4eb0e589d2970f0.png?v=1795844550781&from=source" catchup="none" group-title="湖南",湖南卫视
 http://192.168.8.80:1905/relay/ysp-hnws.m3u8
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://192.168.8.80:1905/logo-cache/4951bad78718aa688cdd.jpg?v=1795844550781&from=source" catchup="none" group-title="湖南",金鹰卡通
