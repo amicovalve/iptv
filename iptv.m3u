@@ -66,3 +66,11 @@ http://192.168.8.80:1905/proxy/mgtv-229.m3u8
 http://192.168.8.80:1905/proxy/mgtv-269.m3u8
 #EXTINF:-1 tvg-id="长沙政法" tvg-name="长沙政法" tvg-logo="http://192.168.8.80:1905/logo-cache/71c901ad68d094fa1fc8.png?v=1795844550781&from=source" catchup="none" group-title="湖南",长沙政法
 http://192.168.8.80:1905/proxy/mgtv-254.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://192.168.8.80:1905/logo-cache/9fca1dd949dc3ac7be35.png?v=1795844550781&from=source" catchup="none" group-title="香港",凤凰资讯
+http://192.168.8.80:1905/fengshows-info.flv?live=1
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://192.168.8.80:1905/logo-cache/17a2a0bdc9150400e64b.png?v=1795844550781&from=source" catchup="none" group-title="香港",凤凰中文
+http://192.168.8.80:1905/fengshows-chinese.flv?live=1
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="http://192.168.8.80:1905/logo-cache/0ed1631cad44391e486c.png?v=1795844550781&from=source" catchup="none" group-title="香港",凤凰香港
+http://192.168.8.80:1905/fengshows-hongkong.flv?live=1
+#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="http://192.168.8.80:1905/logo-cache/5809d958fecaa0daf94a.png?v=1795844550781&from=source" catchup="none" group-title="香港",香港卫视
+http://192.168.8.80:1905/proxy/hkstv-live.m3u8
