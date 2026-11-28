@@ -62,8 +62,6 @@ http://192.168.8.80:1905/proxy/mgtv-316.m3u8
 http://192.168.8.80:1905/proxy/mgtv-261.m3u8
 #EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="http://192.168.8.80:1905/logo-cache/99e84e0e6c8b6cc1a627.jpg?v=1795844550781&from=source" catchup="none" group-title="湖南",湖南国际
 http://192.168.8.80:1905/proxy/mgtv-229.m3u8
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://192.168.8.80:1905/logo-pack/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png?v=483e238c9d" catchup="none" group-title="湖南",快乐垂钓
-http://192.168.8.80:1905/proxy/mgtv-218.m3u8
 #EXTINF:-1 tvg-id="长沙新闻综合" tvg-name="长沙新闻综合" tvg-logo="http://192.168.8.80:1905/logo-cache/fdfc37e0d23e1779bfbe.png?v=1795844550781&from=source" catchup="none" group-title="湖南",长沙新闻综合
 http://192.168.8.80:1905/proxy/mgtv-269.m3u8
 #EXTINF:-1 tvg-id="长沙政法" tvg-name="长沙政法" tvg-logo="http://192.168.8.80:1905/logo-cache/71c901ad68d094fa1fc8.png?v=1795844550781&from=source" catchup="none" group-title="湖南",长沙政法
